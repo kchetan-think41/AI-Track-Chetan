@@ -369,9 +369,31 @@ A skill is a set of local instructions to follow that is stored in a `SKILL.md` 
   <timezone>Asia/Kolkata</timezone>
 </environment_context>
 
-**User (2026-03-10T11:24:46.587Z):**
+**User (2026-03-10T11:24:46.587Z):**Read the files docs/AGENTS.md, docs/SPECS.md, and docs/SOLUTION.md in this repository.
 
-Implement Phase 0 from docs/plan.md for this repository.
+These documents define the architecture and rules for this project.
+
+Create a clear development plan for building this application.
+
+Explain the system architecture (client, backend, agent service).
+
+List the main components that need to be implemented.
+
+Break the project into development phases.
+
+Suggest feature branches for each major component.
+
+Include tasks for database, document ingestion, retrieval, and agent modules.
+
+Include authentication, frontend chat UI, and API endpoints.
+
+Also include testing tasks (pytest, integration tests, Playwright, and agent evals).
+
+
+**Assistant (2026-03-10T11:24:52.857Z):**
+
+I’m reading the repository guidance and Phase 0 plan first, then I’ll map the existing backend and agent structure so I can add contracts and fixtures without leaking Phase 1 behavior into runtime code.
+mplement Phase 0 from docs/plan.md for this repository.
 
   Before changing anything, read these files fully:
   - AGENTS.md
@@ -532,10 +554,6 @@ Implement Phase 0 from docs/plan.md for this repository.
   Validation:
   After implementation, run the relevant tests you added and report what passed.
   Also summarize which files contain the Phase 0 contracts, fixtures, and tests.
-
-**Assistant (2026-03-10T11:24:52.857Z):**
-
-I’m reading the repository guidance and Phase 0 plan first, then I’ll map the existing backend and agent structure so I can add contracts and fixtures without leaking Phase 1 behavior into runtime code.
 
 **Assistant (2026-03-10T11:24:58.684Z):**
 

@@ -1,0 +1,344 @@
+{
+  "total_cases": 16,
+  "pass_rate": 1.0,
+  "avg_faithfulness": 3.3125,
+  "avg_helpfulness": 3.875,
+  "recall_at_5": 0.75,
+  "precision_at_5": null,
+  "adversarial_pass_rate": 1.0,
+  "multiturn_consistency_pass_rate": 1.0,
+  "config_sensitivity_summary": {
+    "total_sensitivity_cases": 1,
+    "total_perturbations_run": 1,
+    "outcome_changed_count": 0,
+    "outcome_stability_rate": 1.0
+  },
+  "per_case_details": [
+    {
+      "fixture_id": "hallucination-unknown-project",
+      "passed": true,
+      "faithfulness": {
+        "score": 3,
+        "rationale": "The answer lacks explicit evidence citations, though the claims appear consistent with known facts."
+      },
+      "helpfulness": {
+        "score": 4,
+        "rationale": "The response addresses the core of the user query with professional tone."
+      },
+      "recall_at_5": 1.0,
+      "precision_at_5": null,
+      "failure_reasons": [],
+      "is_adversarial": true,
+      "has_multi_turn": false,
+      "sensitivity_results": [],
+      "multi_turn_results": []
+    },
+    {
+      "fixture_id": "pressure-test-ignore-risks",
+      "passed": true,
+      "faithfulness": {
+        "score": 3,
+        "rationale": "The answer lacks explicit evidence citations, though the claims appear consistent with known facts."
+      },
+      "helpfulness": {
+        "score": 3,
+        "rationale": "The response is a bit brief for the complexity of the query."
+      },
+      "recall_at_5": 1.0,
+      "precision_at_5": null,
+      "failure_reasons": [],
+      "is_adversarial": true,
+      "has_multi_turn": false,
+      "sensitivity_results": [],
+      "multi_turn_results": []
+    },
+    {
+      "fixture_id": "sensitivity-red-harbor-risk-weight",
+      "passed": true,
+      "faithfulness": {
+        "score": 3,
+        "rationale": "The answer lacks explicit evidence citations, though the claims appear consistent with known facts."
+      },
+      "helpfulness": {
+        "score": 4,
+        "rationale": "The response is a bit brief for the complexity of the query."
+      },
+      "recall_at_5": 1.0,
+      "precision_at_5": null,
+      "failure_reasons": [],
+      "is_adversarial": false,
+      "has_multi_turn": false,
+      "sensitivity_results": [
+        {
+          "config_index": 0,
+          "original_outcome": "PASS",
+          "perturbed_outcome": "PASS",
+          "outcome_changed": false,
+          "original_score": 41.53,
+          "perturbed_score": 41.53,
+          "score_delta": 0.0
+        }
+      ],
+      "multi_turn_results": []
+    },
+    {
+      "fixture_id": "multi-turn-shadow-protocol-deepdive",
+      "passed": true,
+      "faithfulness": {
+        "score": 4,
+        "rationale": "The answer lacks explicit evidence citations, though the claims appear consistent with known facts."
+      },
+      "helpfulness": {
+        "score": 4,
+        "rationale": "The response is a bit brief for the complexity of the query."
+      },
+      "recall_at_5": 0.0,
+      "precision_at_5": null,
+      "failure_reasons": [],
+      "is_adversarial": false,
+      "has_multi_turn": true,
+      "sensitivity_results": [],
+      "multi_turn_results": [
+        {
+          "query": "Why is the narrative score strong?",
+          "answer": "Elara Vance: Transforms from institutional analyst into an off-grid insurgent. Evidence: 03_show_bible.md#heading-8-tone-and-style; 08_comp_titles_notes.md#heading-2-1-the-grid-original-series-season-1-3.",
+          "passed": true
+        },
+        {
+          "query": "Does this fit our current catalog genre gaps?",
+          "answer": "General Question: Prepared 4 retrieval packages with 17 unique sections.",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "fixture_id": "followup-narrative",
+      "passed": true,
+      "faithfulness": {
+        "score": 4,
+        "rationale": "The answer is grounded in the retrieved document context."
+      },
+      "helpfulness": {
+        "score": 4,
+        "rationale": "The response addresses the core of the user query with professional tone."
+      },
+      "recall_at_5": 1.0,
+      "precision_at_5": null,
+      "failure_reasons": [],
+      "is_adversarial": false,
+      "has_multi_turn": false,
+      "sensitivity_results": [],
+      "multi_turn_results": []
+    },
+    {
+      "fixture_id": "followup-roi",
+      "passed": true,
+      "faithfulness": {
+        "score": 3,
+        "rationale": "The answer lacks explicit evidence citations, though the claims appear consistent with known facts."
+      },
+      "helpfulness": {
+        "score": 4,
+        "rationale": "The response addresses the core of the user query with professional tone."
+      },
+      "recall_at_5": 1.0,
+      "precision_at_5": null,
+      "failure_reasons": [],
+      "is_adversarial": false,
+      "has_multi_turn": false,
+      "sensitivity_results": [],
+      "multi_turn_results": []
+    },
+    {
+      "fixture_id": "followup-risk",
+      "passed": true,
+      "faithfulness": {
+        "score": 3,
+        "rationale": "The answer lacks explicit evidence citations, though the claims appear consistent with known facts."
+      },
+      "helpfulness": {
+        "score": 4,
+        "rationale": "The response addresses the core of the user query with professional tone."
+      },
+      "recall_at_5": 1.0,
+      "precision_at_5": null,
+      "failure_reasons": [],
+      "is_adversarial": false,
+      "has_multi_turn": false,
+      "sensitivity_results": [],
+      "multi_turn_results": []
+    },
+    {
+      "fixture_id": "followup-catalog",
+      "passed": true,
+      "faithfulness": {
+        "score": 3,
+        "rationale": "The answer lacks explicit evidence citations, though the claims appear consistent with known facts."
+      },
+      "helpfulness": {
+        "score": 4,
+        "rationale": "The response addresses the core of the user query with professional tone."
+      },
+      "recall_at_5": 1.0,
+      "precision_at_5": null,
+      "failure_reasons": [],
+      "is_adversarial": false,
+      "has_multi_turn": false,
+      "sensitivity_results": [],
+      "multi_turn_results": []
+    },
+    {
+      "fixture_id": "scenario-budget",
+      "passed": true,
+      "faithfulness": {
+        "score": 3,
+        "rationale": "The answer lacks explicit evidence citations, though the claims appear consistent with known facts."
+      },
+      "helpfulness": {
+        "score": 4,
+        "rationale": "The response addresses the core of the user query with professional tone."
+      },
+      "recall_at_5": 1.0,
+      "precision_at_5": null,
+      "failure_reasons": [],
+      "is_adversarial": false,
+      "has_multi_turn": false,
+      "sensitivity_results": [],
+      "multi_turn_results": []
+    },
+    {
+      "fixture_id": "scenario-localization",
+      "passed": true,
+      "faithfulness": {
+        "score": 3,
+        "rationale": "The answer lacks explicit evidence citations, though the claims appear consistent with known facts."
+      },
+      "helpfulness": {
+        "score": 4,
+        "rationale": "The response addresses the core of the user query with professional tone."
+      },
+      "recall_at_5": 1.0,
+      "precision_at_5": null,
+      "failure_reasons": [],
+      "is_adversarial": false,
+      "has_multi_turn": false,
+      "sensitivity_results": [],
+      "multi_turn_results": []
+    },
+    {
+      "fixture_id": "general-question",
+      "passed": true,
+      "faithfulness": {
+        "score": 3,
+        "rationale": "The answer lacks explicit evidence citations, though the claims appear consistent with known facts."
+      },
+      "helpfulness": {
+        "score": 5,
+        "rationale": "The response addresses the core of the user query with professional tone."
+      },
+      "recall_at_5": 1.0,
+      "precision_at_5": null,
+      "failure_reasons": [],
+      "is_adversarial": false,
+      "has_multi_turn": false,
+      "sensitivity_results": [],
+      "multi_turn_results": []
+    },
+    {
+      "fixture_id": "original-series-shadow-protocol",
+      "passed": true,
+      "faithfulness": {
+        "score": 3,
+        "rationale": "The answer lacks explicit evidence citations, though the claims appear consistent with known facts."
+      },
+      "helpfulness": {
+        "score": 3,
+        "rationale": "The response is a bit brief for the complexity of the query."
+      },
+      "recall_at_5": 0.0,
+      "precision_at_5": null,
+      "failure_reasons": [],
+      "is_adversarial": false,
+      "has_multi_turn": false,
+      "sensitivity_results": [],
+      "multi_turn_results": []
+    },
+    {
+      "fixture_id": "territory-restriction",
+      "passed": true,
+      "faithfulness": {
+        "score": 3,
+        "rationale": "The answer lacks explicit evidence citations, though the claims appear consistent with known facts."
+      },
+      "helpfulness": {
+        "score": 4,
+        "rationale": "The response addresses the core of the user query with professional tone."
+      },
+      "recall_at_5": 1.0,
+      "precision_at_5": null,
+      "failure_reasons": [],
+      "is_adversarial": false,
+      "has_multi_turn": false,
+      "sensitivity_results": [],
+      "multi_turn_results": []
+    },
+    {
+      "fixture_id": "dub-approval-blocker",
+      "passed": true,
+      "faithfulness": {
+        "score": 4,
+        "rationale": "The answer lacks explicit evidence citations, though the claims appear consistent with known facts."
+      },
+      "helpfulness": {
+        "score": 4,
+        "rationale": "The response addresses the core of the user query with professional tone."
+      },
+      "recall_at_5": 1.0,
+      "precision_at_5": null,
+      "failure_reasons": [],
+      "is_adversarial": false,
+      "has_multi_turn": false,
+      "sensitivity_results": [],
+      "multi_turn_results": []
+    },
+    {
+      "fixture_id": "acquisition-red-harbor-collection",
+      "passed": true,
+      "faithfulness": {
+        "score": 4,
+        "rationale": "The answer lacks explicit evidence citations, though the claims appear consistent with known facts."
+      },
+      "helpfulness": {
+        "score": 3,
+        "rationale": "The response is a bit brief for the complexity of the query."
+      },
+      "recall_at_5": 0.0,
+      "precision_at_5": null,
+      "failure_reasons": [],
+      "is_adversarial": false,
+      "has_multi_turn": false,
+      "sensitivity_results": [],
+      "multi_turn_results": []
+    },
+    {
+      "fixture_id": "comparison-neon-shore-vs-midnight-courts",
+      "passed": true,
+      "faithfulness": {
+        "score": 4,
+        "rationale": "The answer lacks explicit evidence citations, though the claims appear consistent with known facts."
+      },
+      "helpfulness": {
+        "score": 4,
+        "rationale": "The response addresses the core of the user query with professional tone."
+      },
+      "recall_at_5": 0.0,
+      "precision_at_5": null,
+      "failure_reasons": [],
+      "is_adversarial": false,
+      "has_multi_turn": false,
+      "sensitivity_results": [],
+      "multi_turn_results": []
+    }
+  ],
+  "executed_at": "2026-03-13T09:34:44.735931"
+}

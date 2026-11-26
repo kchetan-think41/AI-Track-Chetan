@@ -13,3 +13,5 @@ dist/
 htmlcov/
 .coverage
 client/test-results/
+prompts/prompt_p0.md
+prompts/prompt_p0.md

@@ -24,6 +24,8 @@ services:
       DATABASE_URL: postgresql+asyncpg://postgres:postgres@db:5432/app_scaffold
       GOOGLE_API_KEY: ${GOOGLE_API_KEY:-}
       GOOGLE_GENAI_USE_VERTEXAI: "false"
+    volumes:
+      - ./data:/app/data:ro
     ports:
       - "8020:8020"
     depends_on:
@@ -57,7 +59,7 @@ services:
       GOOGLE_GENAI_USE_VERTEXAI: "false"
     command: ["sh", "-c", "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000"]
     ports:
-      - "8000:8000"
+      - "8088:8000"
     depends_on:
       db:
         condition: service_healthy
@@ -67,7 +69,7 @@ services:
   client:
     build: ./client
     ports:
-      - "5173:80"
+      - "5180:80"
     depends_on:
       - api
 

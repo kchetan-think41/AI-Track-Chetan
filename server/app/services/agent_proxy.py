@@ -127,7 +127,10 @@ class OrchestratorAgentServiceClient:
             if response.status_code != 200:
                 raise RuntimeError(f"Agent Service error: {response.text}")
 
-            return PublicResponseContract.model_validate(response.json())
+            raw = response.json()
+            contract_keys = set(PublicResponseContract.model_fields)
+            filtered = {k: v for k, v in raw.items() if k in contract_keys}
+            return PublicResponseContract.model_validate(filtered)
 
 
 class StubAgentServiceClient:
